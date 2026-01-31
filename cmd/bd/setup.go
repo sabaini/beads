@@ -169,6 +169,9 @@ func runRecipe(name string) {
 	case "codex":
 		runCodexRecipe()
 		return
+	case "pi":
+		runPiRecipe()
+		return
 	case "aider":
 		runAiderRecipe()
 		return
@@ -300,6 +303,18 @@ func runCodexRecipe() {
 		return
 	}
 	setup.InstallCodex()
+}
+
+func runPiRecipe() {
+	if setupCheck {
+		setup.CheckPi()
+		return
+	}
+	if setupRemove {
+		setup.RemovePi()
+		return
+	}
+	setup.InstallPi()
 }
 
 func runAiderRecipe() {

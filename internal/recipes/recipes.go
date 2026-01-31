@@ -90,6 +90,12 @@ var BuiltinRecipes = map[string]Recipe{
 		Type:        TypeSection,
 		Description: "Codex CLI AGENTS.md section",
 	},
+	"pi": {
+		Name:        "Pi Coding Agent",
+		Path:        "AGENTS.md",
+		Type:        TypeSection,
+		Description: "Pi AGENTS.md section",
+	},
 	"aider": {
 		Name:        "Aider",
 		Type:        TypeMultiFile,
